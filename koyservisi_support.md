@@ -17,7 +17,7 @@ Hata bildirirken aşağıdaki bilgileri paylaşmanız sorunu daha hızlı çözm
 
 ## İletişim
 
-E-posta: [Destek e-posta adresiniz]
+E-posta: studio2d3.support@gmail.com
 
 Görüş ve önerileriniz bizim için değerlidir.
 
