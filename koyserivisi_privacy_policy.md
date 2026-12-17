@@ -1,109 +1,113 @@
 # Köy Servisi · Gizlilik Politikası
 
-*Son güncelleme: 4 Aralık 2026 · Uygulama: Köy Servisi (com.koyservisi)*
+**Son güncelleme 18 Aralık 2026 · Android ve iOS**
 
-Bu politika, Android için yayınlanan **Köy Servisi** oyununun ("Oyun") hangi bilgileri nasıl kullandığını açıklar. Oyunu kullanarak bu politikayı kabul etmiş olursunuz.
+[English version](#english)
 
-## 1. Bizim topladığımız bilgiler
+Bu politika, Köy Servisi’ni oynadığınızda hangi bilgilerin cihazınızda kaldığını, reklam hizmetinin hangi verileri işleyebildiğini ve tercihlerinizi nasıl değiştirebileceğinizi açıklar.
 
-Oyunun bir hesabı, girişi ya da kendi sunucusu yoktur. Adınızı, e-postanızı, telefon numaranızı, rehberinizi, fotoğraflarınızı veya konumunuzu **biz toplamayız**.
+## 1. Oyun kayıtları
 
-Oyun ilerlemeniz (para, satın aldığınız araçlar, ayarlar ve isteğe bağlı olarak yazdığınız profil adı) yalnızca **kendi cihazınızda** saklanır ve bize gönderilmez. Oyunu kaldırdığınızda bu veriler silinir.
+Oynamak için hesap açmanız veya giriş yapmanız gerekmez. Oyun içi paranız, edindiğiniz araçlar, ayarlarınız ve isteğe bağlı profil adınız cihazınızda saklanır. Bu kayıtları geliştiriciye göndermeyiz. Oyunun kendine ait bir sunucusu yoktur.
 
-## 2. Reklamlar (Google AdMob)
+Oynamak için adınızı, e-posta adresinizi veya telefon numaranızı istemeyiz. Rehberinize, fotoğraflarınıza veya cihazınızın hassas konumuna erişmeyiz. Reklam hizmeti IP adresinizden yaklaşık konumunuzu tahmin edebilir.
 
-Oyun, ücretsiz kalabilmek için Google AdMob reklamları gösterir: belirli aralıklarla geçiş reklamları ve isteğe bağlı olarak izleyip oyun içi para kazanabileceğiniz ödüllü reklamlar.
+## 2. Reklamlar ve Google AdMob
 
-AdMob, reklam göstermek, reklam performansını ölçmek ve kötüye kullanımı önlemek için cihazınızdan otomatik olarak şu bilgileri toplayabilir:
+Oyun, Google AdMob aracılığıyla belirli aralıklarla geçiş reklamları gösterir. Ödüllü reklamların sunulduğu sürümlerde oyun içi para kazanmak için reklam izlemeyi seçebilirsiniz.
 
-- Reklam kimliği (Android Advertising ID)
-- Cihaz modeli, işletim sistemi sürümü, dil ve benzeri teknik bilgiler
-- IP adresi ve buna dayalı yaklaşık konum
-- Reklamlarla etkileşimleriniz (gösterim, tıklama)
+Google, reklam sunmak, izin verilen durumlarda reklamları kişiselleştirmek, reklam performansını ölçmek, hizmetlerini iyileştirmek ve sahtekârlığı önlemek için aşağıdaki bilgileri toplayabilir ve reklam iş ortaklarıyla paylaşabilir. Kapsam, platforma, oyun sürümüne, izinlerinize ve gizlilik tercihlerinize göre değişir.
 
-Bu bilgiler doğrudan Google tarafından ve Google'ın politikalarına göre işlenir. Ayrıntılar için:
+- IP adresi ve bundan tahmin edilen yaklaşık konum
+- Cihaz modeli, işletim sistemi sürümü ve dil
+- Android reklam kimliği, iOS’ta takip izni verdiğinizde erişilebilen reklam kimliği (IDFA) ve uygulamaya veya geliştiriciye özgü cihaz tanımlayıcıları
+- Oyun açılışları, reklam gösterimleri, tıklamalar ve video görüntülemeleri gibi etkileşimler
+- Çökme kayıtları, uygulama açılış süresi ve donmalar gibi tanılama ve performans bilgileri
 
-- [Google Gizlilik Politikası](https://policies.google.com/privacy)
-- [Google'ın, iş ortaklarının sitelerini ve uygulamalarını kullanmanız durumunda verileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites)
+## 3. İzinler ve tercihler
 
-## 3. Onay ve tercihleriniz
+- **Reklam tercihleri.** Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre gibi bölgelerde, gerektiğinde Google’ın onay formu gösterilir. Reklam tercihlerinizi bu formda belirleyebilir, daha sonra oyun içindeki **Ayarlar → Reklam gizliliği** bölümünden değiştirebilir veya onayınızı geri çekebilirsiniz.
+- **Android.** Cihazınızın ayarlarında “Reklamlar”ı arayarak reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Seçenekler cihazınıza ve Android sürümüne göre değişebilir.
+- **iOS.** Başka şirketlere ait uygulama ve web sitelerindeki etkinliğinizle ilişkilendirilerek takip edilmeniz için Apple’ın Uygulama Takibi Şeffaflığı (ATT) sistemi üzerinden izniniz istenir. İzin vermezseniz oyun IDFA’ya erişemez ve bu amaçla sizi takip edemez. Tercihinizi **Ayarlar → Gizlilik ve Güvenlik → Takip** bölümünden değiştirebilirsiniz.
 
-- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'deki kullanıcılara oyun ilk açıldığında Google'ın onay formu gösterilir. Kişiselleştirilmiş reklamları kabul ya da reddedebilirsiniz. Bu tercihi daha sonra oyunun *Ayarlar → Reklam gizliliği* bölümünden değiştirebilirsiniz.
-- Reklam kimliğinizi sıfırlayabilir ya da silebilirsiniz: Android *Ayarlar → Google → Reklamlar* (cihaza göre yeri değişebilir).
-- Oyunu kaldırmak, cihazınızdaki tüm oyun verilerini siler.
+Takip iznini veya reklam kişiselleştirmesini reddetseniz de oyunu oynayabilirsiniz. Reklamlar gösterilmeye devam edebilir.
 
-## 4. Çocuklar
+## 4. Saklama ve silme
 
-Oyun 13 yaşın altındaki çocuklara yönelik değildir ve bilerek 13 yaşından küçük çocuklardan kişisel bilgi toplamayız. Çocuğunuzun oyunu kullandığını düşünüyorsanız bizimle iletişime geçin.
+Oyun kayıtları, uygulama verilerini silene kadar cihazınızda kalır. Android’de oyunun depolama alanını temizleyebilir veya oyunu kaldırabilirsiniz. iOS’ta yerel kayıtları kaldırmak için **Uygulamayı Sil** seçeneğini kullanın. **Uygulamayı Kaldır** seçeneği belgeleri ve verileri saklayabilir. Cihaz yedeklerindeki kopyalar, yedekleme ayarlarınıza bağlı olarak kalabilir veya geri yüklenebilir.
 
-## 5. Veri paylaşımı ve satış
+Oyunu silmek, Google’ın daha önce aldığı verileri otomatik olarak silmez. Google’ın saklama süreleri veri türüne ve işleme amacına göre değişir. Ayrıntılar için [Google’ın veri saklama açıklamasını](https://policies.google.com/technologies/retention?hl=tr) ve [gizlilik denetimlerini](https://myaccount.google.com/data-and-privacy?hl=tr) inceleyebilirsiniz.
 
-Kişisel verilerinizi satmayız. Yukarıda açıklanan reklam hizmeti (Google AdMob) dışında hiçbir üçüncü tarafla veri paylaşmayız.
+## 5. Paylaşım ve güvenlik
 
-## 6. Güvenlik
+Kişisel verilerinizi satmayız. Yerel oyun kayıtlarınızı reklam amacıyla paylaşmayız. AdMob’a iletilen veriler aktarım sırasında şifrelenir. Google’ın verileri nasıl kullandığını [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr) ve [Google hizmetlerini kullanan uygulamalardaki veri işleme açıklaması](https://policies.google.com/technologies/partner-sites?hl=tr) üzerinden inceleyebilirsiniz.
 
-Oyun verileriniz cihazınızda kalır. AdMob ile yapılan iletişim Google tarafından şifreli bağlantı üzerinden yapılır.
+## 6. Çocuklar
+
+Oyun 13 yaşından küçük çocuklara yönelik değildir. Bilerek 13 yaşından küçük çocuklardan kişisel bilgi toplamayız. Çocuğunuzun kişisel bilgilerinin işlendiğini düşünüyorsanız lütfen bize ulaşın.
 
 ## 7. Değişiklikler
 
-Bu politika güncellenebilir. Değişiklikler bu sayfada yeni tarihle yayınlanır.
+Bu politikayı güncellediğimizde yeni metni ve güncelleme tarihini bu sayfada yayımlarız.
 
 ## 8. İletişim
 
-Sorularınız ve veri talepleriniz için: **[E-POSTA ADRESİNİ BURAYA YAZ]**
+Gizlilik sorularınız ve verilerinize erişim, düzeltme veya silme talepleriniz için [cdeveloperr@gmail.com](mailto:cdeveloperr@gmail.com) adresine yazabilirsiniz. Bize yazdığınızda e-posta adresinizi ve mesajınızda paylaştığınız bilgileri talebinizi yanıtlamak için kullanırız. Yazışmaları talebinizi sonuçlandırmak ve varsa yasal yükümlülüklerimizi yerine getirmek için gereken süre boyunca saklarız.
 
 ---
 
+<a id="english"></a>
+
 # Köy Servisi · Privacy Policy
 
-*Last updated: December 4, 2026 · App: Köy Servisi (com.koyservisi)*
+**Last updated December 18, 2026 · Android and iOS**
 
-This policy explains what information the Android game **Köy Servisi** (the "Game") uses and how. By using the Game you agree to this policy.
+This policy explains what stays on your device when you play Köy Servisi, what information the advertising service may process and how you can change your preferences.
 
-## 1. Information we collect
+## 1. Game saves
 
-The Game has no account, no login and no server of its own. **We do not collect** your name, email, phone number, contacts, photos or location.
+You can play without an account or login. Your in-game currency, vehicles, settings and optional profile name are stored on your device. The game does not send these records to the developer or operate a server of its own.
 
-Your game progress (money, vehicles you bought, settings and an optional profile name you type) is stored **only on your device** and is never sent to us. Uninstalling the Game deletes it.
+We do not ask for your name, email address or phone number to play. We do not access your contacts, photos or precise device location. The advertising service may estimate your approximate location from your IP address.
 
-## 2. Advertising (Google AdMob)
+## 2. Advertising and Google AdMob
 
-To stay free, the Game shows Google AdMob ads: interstitial ads at intervals, and optional rewarded ads you can choose to watch for in-game money.
+The game displays interstitial ads at intervals through Google AdMob. In versions that offer rewarded ads, you can choose to watch an ad to earn in-game currency.
 
-AdMob may automatically collect the following from your device to serve ads, measure ad performance and prevent fraud:
+Google may collect the following information and share it with advertising partners to serve ads, personalise them where permitted, measure ad performance, improve services and prevent fraud. The information involved depends on the platform, game version, permissions and privacy choices.
 
-- Advertising ID (Android Advertising ID)
-- Device model, OS version, language and similar technical information
-- IP address and approximate location derived from it
-- Your interactions with ads (impressions, clicks)
+- IP address and approximate location inferred from it
+- Device model, operating system version and language
+- Android advertising ID, the iOS advertising identifier (IDFA) when you allow tracking, and app-specific or developer-specific device identifiers
+- Interactions such as game launches, ad impressions, clicks and video views
+- Diagnostics and performance information such as crash logs, app launch times and freezes
 
-This information is processed directly by Google under Google's policies. See:
+## 3. Permissions and choices
 
-- [Google Privacy Policy](https://policies.google.com/privacy)
-- [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+- **Ad preferences.** In regions including the European Economic Area, the United Kingdom and Switzerland, Google’s consent form appears when required. You can set your preferences there and later change them or withdraw consent under **Settings → Ad privacy** in the game.
+- **Android.** Search for “Ads” in your device settings to reset or delete your advertising ID. Available options vary by device and Android version.
+- **iOS.** Apple’s App Tracking Transparency (ATT) prompt asks for permission before tracking you across apps and websites owned by other companies. If you decline, the game cannot access the IDFA or track you for that purpose. You can change your choice under **Settings → Privacy & Security → Tracking**.
 
-## 3. Consent and your choices
+You can play even if you decline tracking or ad personalisation. You may still see ads.
 
-- Users in the European Economic Area, the UK and Switzerland see Google's consent form when the Game first starts and can accept or refuse personalised ads. You can change this later in the Game under *Settings → Ad privacy*.
-- You can reset or delete your Advertising ID in Android *Settings → Google → Ads* (location may vary by device).
-- Uninstalling the Game removes all game data from your device.
+## 4. Retention and deletion
 
-## 4. Children
+Game saves remain on your device until you delete the app data. On Android, clear the game’s storage or uninstall it. On iOS, choose **Delete App** to remove local saves. **Offload App** can keep documents and data. Copies in device backups may remain or be restored depending on your backup settings.
 
-The Game is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe your child is using the Game, please contact us.
+Deleting the game does not automatically erase data Google has already received. Google’s retention periods vary by data type and purpose. See [Google’s data retention policy](https://policies.google.com/technologies/retention?hl=en) and [privacy controls](https://myaccount.google.com/data-and-privacy?hl=en).
 
-## 5. Sharing and sale of data
+## 5. Sharing and security
 
-We do not sell personal data. We do not share data with any third party other than the advertising service described above (Google AdMob).
+We do not sell your personal data or share your local game saves for advertising. Data sent to AdMob is encrypted in transit. See the [Google Privacy Policy](https://policies.google.com/privacy?hl=en) and [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites?hl=en).
 
-## 6. Security
+## 6. Children
 
-Your game data stays on your device. Communication with AdMob is handled by Google over encrypted connections.
+The game is not directed at children under 13. We do not knowingly collect personal information from children under 13. Please contact us if you believe your child’s personal information has been processed.
 
 ## 7. Changes
 
-We may update this policy. Changes will be posted on this page with a new date.
+When we update this policy, we publish the revised text and date on this page.
 
 ## 8. Contact
 
-For questions and data requests: **[YOUR EMAIL ADDRESS HERE]**
+For privacy questions or requests to access, correct or delete your data, email [cdeveloperr@gmail.com](mailto:cdeveloperr@gmail.com). When you contact us, we use your email address and the information in your message to respond. We retain correspondence for as long as needed to resolve your request and meet any applicable legal obligations.
